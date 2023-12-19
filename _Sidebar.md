@@ -18,7 +18,7 @@ Si on vous dit Père Noël, vous pensez aux paysages tapis de neige, aux chemin�
 Cependant, si vous interrogez un habitant du Missouri, et plus précisément de la ville de Branson, il va vous en apprendre une bonne ! Là-bas, le Père Noël n’attend pas le jour célébrant la naissance du petit Jésus, pour pointer le bout de son nez ! D’ailleurs, il n’est même pas seul ! En Juillet, à Branson, c’est presque un millier de Pères Noël qui débarquent en ville !
 
 
-[Qu'est-ce que je fais de ça ](https://postimg.cc/VrJF0wVn
+[Qu'est-ce que je fais de ça ](aHR0cHM6Ly9wb3N0aW1nLmNjL1ZySkYwd1Zu
 Avec ses rennes
 Des cadeaux pour tous les enfants
 Il rit Ho Ho Ho
